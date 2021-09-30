@@ -311,3 +311,11 @@ mapping:
     layoutMetadata:
     # ... optional layout metadata specific for this element
 ```
+
+## Sample code
+
+Some proof of concept code can be found in the following repositories/branches:
+
+ - [kiara_modules.network_analysis (feature/extra_modules_from_lumy)](https://github.com/DHARPA-Project/kiara_modules.network_analysis/tree/feature/extra_modules_from_lumy)
+ - [kiara_modules.playground (feature/rk_network_analysis_playground)](https://github.com/DHARPA-Project/kiara_modules.playground/tree/feature/rk_network_analysis_playground)
+ - [lumy (feature/kiara-auto-ui)](https://github.com/DHARPA-Project/lumy/tree/feature/kiara-auto-ui)
